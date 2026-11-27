@@ -1,0 +1,196 @@
+# Workshop deadlines (/resources/deadlines/#workshops), maintained by hand.
+#
+# No public dataset tracks workshop calls, so add them here from each
+# workshop's call for papers. Past deadlines drop off the page by themselves.
+#
+#   name:      full workshop name
+#   short:     acronym shown as the title (optional)
+#   venue:     host conference, e.g. "ICLR 2027"
+#   topics:    keys from _data/deadlines.yml (llm, nlp, ml, vlm, cv, hci, ai4se, dl, ai4comm).
+#              The FIRST topic decides which group the workshop is listed under.
+#   archival:  true  = papers appear in proceedings
+#              false = non-archival (you can still submit the work elsewhere later)
+#              both  = the workshop offers an archival and a non-archival track
+#              leave it out if the call doesn't say
+#   deadline:  "YYYY-MM-DD HH:MM:SS" (quote it; a bare date means 23:59:59)
+#   timezone:  AoE, UTC, UTC+9, UTC-7, PT, or an IANA zone such as Asia/Seoul
+#   date:      when the workshop takes place (free text, optional)
+#   place:     city, country (optional)
+#   link:      call-for-papers URL
+#   note:      short caveat shown on the card (optional)
+#
+# Each entry below was checked against the workshop's own website on 2026-11-28.
+# Still to add when their calls appear: ICLR 2027 workshops (list due Dec 7),
+# CHI 2027 workshops (sites due Dec 17), CVPR / ACL / ICML / FSE 2027 workshops.
+
+# ---------- AAAI-27 workshops (Montréal, Feb 22-23, 2027) ----------
+
+- name: "Neuro-Symbolic AI in Large Foundation Models"
+  short: "NeSy-FM"
+  venue: "AAAI 2027"
+  topics: [llm, ml]
+  archival: false
+  deadline: "2026-11-30 23:59:59"
+  timezone: AoE
+  date: "Feb 22 or 23, 2027"
+  place: "Montréal, Canada"
+  link: "https://llm-symbol.github.io/NeSy-FM-AAAI2027/"
+
+- name: "Physics-Governed AI for Energy"
+  short: "PGAI4E"
+  venue: "AAAI 2027"
+  topics: [ml]
+  archival: false
+  deadline: "2026-12-02 23:59:59"
+  timezone: AoE
+  date: "Feb 22 or 23, 2027"
+  place: "Montréal, Canada"
+  link: "https://pgai4e.github.io/"
+  note: "Deadline extended from Nov 20."
+
+- name: "Second Workshop on New Frontiers in Information Retrieval"
+  short: "FrontierIR"
+  venue: "AAAI 2027"
+  topics: [nlp, llm]
+  archival: false
+  deadline: "2026-12-10 23:59:59"
+  timezone: AoE
+  date: "Feb 22 or 23, 2027"
+  place: "Montréal, Canada"
+  link: "https://frontier-ir-workshop.github.io/"
+  note: "Deadline extended from Nov 20."
+
+- name: "Second Workshop on AI for Scientific Research"
+  short: "AI4Research"
+  venue: "AAAI 2027"
+  topics: [llm, ml]
+  archival: false
+  deadline: "2026-12-10 23:59:59"
+  timezone: AoE
+  date: "Feb 22-23, 2027"
+  place: "Montréal, Canada"
+  link: "https://ai4research-workshop.github.io/"
+
+- name: "Energy Efficient Machine Learning and Cognitive Computing (12th edition)"
+  short: "EMC²"
+  venue: "AAAI 2027"
+  topics: [ml, dl]
+  deadline: "2026-12-25 23:59:00"
+  timezone: PT
+  date: "Feb 22-23, 2027"
+  place: "Montréal, Canada"
+  link: "https://www.emc2-ai.org/aaai-27"
+
+- name: "Bridging Neurons and Symbols for Reasoning over LLMs and Knowledge Graphs"
+  short: "NeusymBridge"
+  venue: "AAAI 2027"
+  topics: [llm, nlp]
+  deadline: "2026-12-27 23:59:00"
+  timezone: AoE
+  date: "Feb 22 or 23, 2027"
+  place: "Montréal, Canada"
+  link: "https://neusymbridge.github.io/call-for-papers.html"
+
+# ---------- IEEE INFOCOM 2027 workshops (Honolulu, May 24, 2027) ----------
+
+- name: "Fusion of Data, Operation, Information, and Communication Technologies for Industrial Internet and Society 5.0"
+  short: "DOICT-IndSoc"
+  venue: "INFOCOM 2027"
+  topics: [ai4comm]
+  archival: true
+  deadline: "2026-12-29 00:00:00"
+  timezone: UTC
+  date: "May 24, 2027"
+  place: "Honolulu, USA"
+  link: "https://indsocws-pixel.github.io/doict-indsoc/"
+  note: "Exact cutoff time still to be announced; the site counts down to 00:00 UTC. Papers go to IEEE Xplore."
+
+# ---------- ACM Web Conference (WWW) 2027 workshops (Dublin, May 10-11, 2027) ----------
+
+- name: "Workshop on Security, Safety, and Trust for Agents on the Web"
+  short: "WASST"
+  venue: "WWW 2027"
+  topics: [llm, ml]
+  archival: both
+  deadline: "2027-01-04 00:00:00"
+  timezone: UTC
+  date: "May 10-11, 2027"
+  place: "Dublin, Ireland"
+  link: "https://www-agent-sec.github.io/"
+  note: "Due 00:00 UTC, earlier than the usual end-of-day AoE."
+
+- name: "Accessibility for the Agentic Web"
+  short: "AccessAgent"
+  venue: "WWW 2027"
+  topics: [hci, llm]
+  archival: true
+  deadline: "2027-01-04 23:59:59"
+  timezone: AoE
+  date: "May 10-11, 2027"
+  place: "Dublin, Ireland"
+  link: "https://accessagent.github.io/WebConf2027.AccessAgent/"
+
+- name: "Frontiers in Graph Machine Learning for the Large Model Era"
+  short: "GMLLM"
+  venue: "WWW 2027"
+  topics: [ml, dl, llm]
+  archival: both
+  deadline: "2027-01-04 23:59:59"
+  timezone: AoE
+  date: "May 10-11, 2027"
+  place: "Dublin, Ireland"
+  link: "https://magic-group-buaa.github.io/WWW2027_workshop/pages/call.html"
+  note: "Archival in the ACM Companion Proceedings by default; authors may opt out."
+
+- name: "Trust Under Budget: Reliable, Efficient, and Safe (Vision) Large Language Models for Deployment"
+  short: "TUBLMs"
+  venue: "WWW 2027"
+  topics: [vlm, llm, cv]
+  deadline: "2027-01-04 23:59:00"
+  timezone: AoE
+  date: "May 10-11, 2027"
+  place: "Dublin, Ireland"
+  link: "https://www-trust-under-budget.github.io/www2027-workshop/"
+
+- name: "Fourth International Workshop on Prompt Engineering for Pre-Trained Language Models"
+  short: "PromptEng"
+  venue: "WWW 2027"
+  topics: [llm, nlp]
+  deadline: "2027-01-04 23:59:00"
+  timezone: AoE
+  date: "May 10-11, 2027"
+  place: "Dublin, Ireland"
+  link: "https://prompteng-ws.github.io/2027/"
+  note: "Organisers plan CEUR-WS proceedings if possible."
+
+- name: "Third Workshop on Human-Centered Recommender Systems"
+  short: "HCRS"
+  venue: "WWW 2027"
+  topics: [hci, ml]
+  deadline: "2027-01-04 23:59:59"
+  timezone: AoE
+  date: "May 10-11, 2027"
+  place: "Dublin, Ireland"
+  link: "https://hcrs2027.github.io"
+
+- name: "Workshop on Adverse Impacts and Collateral Effects of Artificial Intelligence Technologies"
+  short: "AiOfAi"
+  venue: "WWW 2027"
+  topics: [ml]
+  deadline: "2027-01-04 23:59:59"
+  timezone: AoE
+  date: "May 9, 2027"
+  place: "Dublin, Ireland"
+  link: "https://sites.google.com/view/aiofai2027/call-for-papers"
+  note: "The site gives the date only; AoE is the conference-wide default."
+
+- name: "Next-Gen Code Development with Collaborative AI Agents (2nd edition)"
+  short: "CodeMates"
+  venue: "WWW 2027"
+  topics: [ai4se, llm]
+  deadline: "2027-01-04 23:59:59"
+  timezone: AoE
+  date: "May 10-11, 2027"
+  place: "Dublin, Ireland"
+  link: "https://www2027.thewebconf.org/workshops/"
+  note: "No workshop website yet; this is the WWW-wide workshop deadline. Check its own call once it is posted."

@@ -1,0 +1,63 @@
+---
+title: AI Conference Deadlines
+description: "Live countdowns for CORE A* and A conferences in machine learning, deep learning, NLP, LLMs, computer vision, AI4SE, AI4Comm, and HCI, plus archival and non-archival workshops."
+layout: wide
+nav: resources
+permalink: /resources/deadlines/
+---
+{%- assign cfg = site.data.deadlines %}
+        <section class="section dl-page dl-view-tiles" aria-labelledby="dl-title">
+            <p class="dl-crumb"><a href="{{ '/resources.html' | relative_url }}">Resources</a> /</p>
+            <h1 id="dl-title" class="section-title">AI Conference Deadlines</h1>
+            <p class="page-intro">Live countdowns for every CORE {{ cfg.ranks | join: " and " }} venue in machine learning, deep learning, NLP, LLMs, computer vision, AI4SE, AI4Comm, and HCI. Times are shown in your time zone (<span id="dl-tz">local</span>). Hover over a date to see the organisers' original time zone.</p>
+
+            <div class="dl-next" id="dl-next">
+                <span class="dl-next-label">Next up</span>
+                <span class="dl-next-body">Loading deadlines…</span>
+            </div>
+
+            <div class="dl-controls">
+                <div class="filter-bar" role="group" aria-label="Filter by topic (select one or more)">
+                    <span class="dl-filter-label">Topic</span>
+                    {%- for t in cfg.topics %}
+                    <button class="filter-chip" type="button" data-dl-topic="{{ t.key }}" aria-pressed="false">{{ t.label }}</button>
+                    {%- endfor %}
+                </div>
+                <div class="filter-bar" role="group" aria-label="Filter by CORE rank">
+                    <span class="dl-filter-label">Rank</span>
+                    {%- for r in cfg.ranks %}
+                    <button class="filter-chip" type="button" data-dl-rank="{{ r }}" aria-pressed="false">{{ r }}</button>
+                    {%- endfor %}
+                    <label class="dl-search">
+                        <span class="visually-hidden">Search venues</span>
+                        <input id="dl-search" type="search" placeholder="Search venues…" autocomplete="off">
+                    </label>
+                    <label class="dl-toggle"><input id="dl-hide-closed" type="checkbox"> Only open calls</label>
+                    <div class="dl-view-switch" role="group" aria-label="Layout">
+                        <button class="filter-chip active" type="button" data-dl-view="tiles" aria-pressed="true">Tiles</button>
+                        <button class="filter-chip" type="button" data-dl-view="list" aria-pressed="false">List</button>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="blog-subhead" id="conferences">Conferences</h2>
+            <p id="dl-status" class="visually-hidden" role="status"></p>
+            <div id="dl-conferences" class="dl-list">
+                <p class="dl-empty">Fetching the latest dates…</p>
+            </div>
+
+            <h2 class="blog-subhead" id="workshops">Workshops</h2>
+            <div class="filter-bar" role="group" aria-label="Filter workshops by type">
+                <span class="dl-filter-label">Type</span>
+                <button class="filter-chip" type="button" data-dl-archival="yes" aria-pressed="false">Archival</button>
+                <button class="filter-chip" type="button" data-dl-archival="no" aria-pressed="false">Non-archival</button>
+            </div>
+            <div id="dl-workshops" class="dl-list"></div>
+
+            <p class="dl-source">
+                Conference dates load live from the <a href="{{ cfg.source.repo }}" target="_blank" rel="noreferrer">{{ cfg.source.name }}</a> community dataset ({{ cfg.source.license }} licence) each time you visit, and are cached in your browser for a few hours. Ranks are CORE ranks as listed there. Workshops are added by hand. Always confirm a deadline on the official call for papers. <span id="dl-synced"></span>
+            </p>
+        </section>
+
+        <script type="application/json" id="dl-config">{"source": {{ cfg.source.url | jsonify }}, "ranks": {{ cfg.ranks | jsonify }}, "topics": {{ cfg.topics | jsonify }}, "venues": {{ cfg.venues | jsonify }}, "workshops": {{ site.data.workshops | jsonify | replace: "</", "<\/" }}}</script>
+        <script src="{{ '/assets/js/deadlines.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

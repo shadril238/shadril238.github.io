@@ -1693,3 +1693,458 @@ a {
         transition: none;
     }
 }
+
+/* ---------- Resources: AI conference deadlines ---------- */
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+.entry-mark .icon-clock {
+    width: 1.75rem;
+    height: 1.75rem;
+}
+
+.dl-crumb {
+    margin: 0 0 0.3rem;
+    color: var(--muted);
+    font-size: 0.88rem;
+}
+
+.dl-page .page-intro {
+    margin-bottom: 1.4rem;
+}
+
+.dl-next {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.75rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--rule);
+    border-left: 3px solid var(--accent);
+    border-radius: 6px;
+    background: var(--surface);
+}
+
+.dl-next-label {
+    color: var(--accent-strong);
+    font: 700 0.72rem/1.2 ui-monospace, SFMono-Regular, Consolas, monospace;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.dl-next-body .dl-count {
+    font-weight: 700;
+}
+
+.dl-next-date {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.dl-controls .filter-bar {
+    margin: 0.9rem 0 0;
+}
+
+.dl-filter-label {
+    min-width: 3.1rem;
+    color: var(--muted);
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.dl-search input {
+    width: 12rem;
+    padding: 0.25rem 0.55rem;
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    background: var(--page);
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.85rem;
+}
+
+.dl-search input:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+}
+
+.dl-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: var(--muted);
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.dl-toggle input {
+    accent-color: var(--accent);
+}
+
+.dl-list {
+    border-top: 1px solid var(--rule);
+}
+
+.dl-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 1rem;
+    padding: 0.95rem 0;
+    border-bottom: 1px solid var(--rule);
+}
+
+.dl-head {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.dl-name {
+    margin: 0;
+    color: var(--ink);
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.dl-name a {
+    color: var(--accent-strong);
+}
+
+.dl-rank,
+.dl-type {
+    padding: 0.05rem 0.42rem;
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    color: var(--muted);
+    font: 700 0.72rem/1.4 ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+.dl-rank-top,
+.dl-type-yes,
+.dl-type-both {
+    border-color: color-mix(in srgb, var(--accent-warm) 50%, transparent);
+    background: var(--warm-bg);
+    color: var(--accent-warm);
+}
+
+.dl-full,
+.dl-meta {
+    margin: 0.2rem 0 0;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.dl-meta {
+    color: var(--muted);
+}
+
+.dl-rows {
+    margin: 0.5rem 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.88rem;
+}
+
+.dl-rows li {
+    display: grid;
+    grid-template-columns: 12rem minmax(0, 1fr);
+    gap: 0 0.6rem;
+}
+
+.dl-row-label {
+    color: var(--muted);
+}
+
+.dl-note {
+    margin: 0.35rem 0 0;
+    color: var(--muted);
+    font-size: 0.82rem;
+    font-style: italic;
+    line-height: 1.4;
+}
+
+.dl-rows time {
+    cursor: help;
+}
+
+.dl-rows .dl-past {
+    color: var(--muted);
+    text-decoration: line-through;
+    text-decoration-color: color-mix(in srgb, var(--muted) 60%, transparent);
+}
+
+.dl-rows .dl-is-next {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.dl-clock {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    min-width: 10.5rem;
+    text-align: right;
+}
+
+.dl-count {
+    color: var(--accent-strong);
+    font: 700 1.05rem/1.3 ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+}
+
+.dl-count-label {
+    color: var(--muted);
+    font-size: 0.78rem;
+}
+
+.dl-soon .dl-clock .dl-count {
+    color: var(--accent-warm);
+}
+
+.dl-urgent .dl-clock .dl-count {
+    color: #c0392b;
+}
+
+.dark-mode .dl-urgent .dl-clock .dl-count {
+    color: #ff7b72;
+}
+
+.dl-count.dl-muted {
+    color: var(--muted);
+}
+
+.dl-tba .dl-name,
+.dl-closed .dl-name {
+    opacity: 0.8;
+}
+
+.dl-empty {
+    margin: 0;
+    padding: 1rem 0;
+    color: var(--muted);
+}
+
+.dl-source {
+    margin: 2.4rem 0 0;
+    color: var(--muted);
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 640px) {
+    .dl-card {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+
+    .dl-clock {
+        order: -1;
+        flex-direction: row;
+        align-items: baseline;
+        gap: 0.5rem;
+        min-width: 0;
+        text-align: left;
+    }
+
+    .dl-rows li {
+        grid-template-columns: 1fr;
+        margin-bottom: 0.25rem;
+    }
+
+    .dl-search input {
+        width: 100%;
+    }
+
+    .dl-search {
+        flex: 1 1 100%;
+    }
+}
+
+/* ---------- Deadlines: tiles view ---------- */
+
+.dl-page .page-intro {
+    max-width: 850px;
+}
+
+.dl-view-switch {
+    display: inline-flex;
+    gap: 0.3rem;
+    margin-left: auto;
+}
+
+.dl-list {
+    text-align: left;
+}
+
+.dl-view-tiles .dl-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 1rem;
+    padding-top: 0.9rem;
+    border-top: 0;
+}
+
+.dl-view-tiles .dl-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem 1.05rem 0.95rem;
+    border: 1px solid var(--rule);
+    border-top: 3px solid var(--accent);
+    border-radius: 8px;
+    background: var(--surface);
+    transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.dl-view-tiles .dl-card:hover,
+.dl-view-tiles .dl-card:focus-within {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+    box-shadow: 0 10px 26px rgb(9 13 20 / 18%);
+}
+
+.dl-view-tiles .dl-soon {
+    border-top-color: var(--accent-warm);
+}
+
+.dl-view-tiles .dl-urgent {
+    border-top-color: #c0392b;
+}
+
+.dark-mode .dl-view-tiles .dl-urgent {
+    border-top-color: #ff7b72;
+}
+
+.dl-view-tiles .dl-tba,
+.dl-view-tiles .dl-closed {
+    border-top-color: var(--rule);
+}
+
+/* Lay the card's parts out in one column: name, countdown, then details. */
+.dl-view-tiles .dl-card-main {
+    display: contents;
+}
+
+.dl-view-tiles .dl-head {
+    order: 0;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.dl-view-tiles .dl-clock {
+    order: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    min-width: 0;
+    padding: 0.5rem 0.7rem;
+    border-radius: 6px;
+    background: var(--page);
+    text-align: left;
+}
+
+.dl-view-tiles .dl-clock .dl-count {
+    font-size: 1.3rem;
+}
+
+.dl-view-tiles .dl-full {
+    order: 2;
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.dl-view-tiles .dl-meta {
+    order: 3;
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+.dl-view-tiles .dl-rows {
+    order: 4;
+    margin: 0;
+    font-size: 0.84rem;
+}
+
+.dl-view-tiles .dl-rows li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0 0.5rem;
+    padding: 0.12rem 0;
+}
+
+/* Tiles show what's still ahead; the list view keeps the full history. */
+.dl-view-tiles .dl-rows .dl-past {
+    display: none;
+}
+
+.dl-view-tiles .dl-note {
+    order: 5;
+    display: -webkit-box;
+    overflow: hidden;
+    margin: 0;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.dl-view-tiles .tag-row {
+    order: 6;
+    margin: auto 0 0;
+    padding-top: 0.25rem;
+}
+
+.dl-view-tiles .dl-empty {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 640px) {
+    .dl-view-switch {
+        margin-left: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dl-view-tiles .dl-card:hover,
+    .dl-view-tiles .dl-card:focus-within {
+        transform: none;
+    }
+}
+
+/* Workshop topic groups (priority order) */
+.dl-group {
+    margin: 1.4rem 0 0.2rem;
+    color: var(--ink);
+    font-family: "Crimson Pro", Georgia, serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.dl-group:first-child {
+    margin-top: 0.4rem;
+}
+
+.dl-group-count {
+    margin-left: 0.3rem;
+    color: var(--muted);
+    font: 600 0.75rem/1 ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+.dl-view-tiles .dl-group {
+    grid-column: 1 / -1;
+    margin: 0.8rem 0 -0.3rem;
+}
+
+.dl-view-tiles .dl-group:first-child {
+    margin-top: 0;
+}

@@ -1,0 +1,100 @@
+# AI conference deadlines (/resources/deadlines/).
+#
+# Dates are NOT stored here. The page fetches them live in the visitor's
+# browser from the community-maintained ccf-deadlines dataset (MIT licence),
+# then keeps only the venues listed below whose CORE rank is in `ranks`.
+#
+# To add a venue: copy its exact `title` from ccf-deadlines (search
+# https://ccfddl.com/conference/allconf.json) and list the topics it belongs
+# to. A venue whose CORE rank is not in `ranks` is skipped automatically.
+
+source:
+  name: ccf-deadlines
+  url: https://ccfddl.com/conference/allconf.json
+  repo: https://github.com/ccfddl/ccf-deadlines
+  license: MIT
+
+ranks: ["A*", "A"]
+
+# key: used in venues below. label: shown on the filter chip.
+# The order here is the priority order: filter chips follow it, and workshops
+# are grouped under these topics in this order.
+topics:
+  - { key: llm, label: "LLM" }
+  - { key: nlp, label: "NLP" }
+  - { key: ml, label: "Machine Learning" }
+  - { key: vlm, label: "VLM" }
+  - { key: cv, label: "Computer Vision" }
+  - { key: hci, label: "HCI" }
+  - { key: ai4se, label: "AI4SE" }
+  - { key: dl, label: "Deep Learning" }
+  - { key: ai4comm, label: "AI4Comm" }
+
+# ccf-deadlines title -> topics
+venues:
+  # Machine learning and deep learning
+  NeurIPS: [ml, dl, llm]
+  ICML: [ml, dl, llm]
+  ICLR: [ml, dl, llm]
+  AAAI: [ml, dl]
+  IJCAI: [ml, dl]
+  ECAI: [ml]
+  AAMAS: [ml]
+  AISTATS: [ml]
+  UAI: [ml]
+  COLT: [ml]
+  SIGKDD: [ml]
+  ECML-PKDD: [ml]
+  ICDM: [ml]
+  WSDM: [ml]
+  CIKM: [ml]
+  WWW: [ml]
+  # NLP and LLMs
+  ACL: [nlp, llm]
+  EMNLP: [nlp, llm]
+  NAACL: [nlp, llm]
+  EACL: [nlp, llm]
+  SIGIR: [nlp]
+  InterSpeech: [nlp]
+  # Computer vision
+  CVPR: [cv, vlm, dl]
+  ICCV: [cv, vlm, dl]
+  ECCV: [cv, vlm, dl]
+  WACV: [cv]
+  BMVC: [cv]
+  ACM MM: [cv]
+  ICME: [cv]
+  MICCAI: [cv]
+  ICDAR: [cv]
+  # AI for software engineering
+  ICSE: [ai4se]
+  FSE: [ai4se]
+  ASE: [ai4se]
+  ISSTA: [ai4se]
+  MSR: [ai4se]
+  ICSME: [ai4se]
+  SANER: [ai4se]
+  ICPC: [ai4se]
+  ICST: [ai4se]
+  RE: [ai4se]
+  EASE: [ai4se]
+  ESEM: [ai4se]
+  ISSRE: [ai4se]
+  # AI for communications and networking
+  SIGCOMM: [ai4comm]
+  INFOCOM: [ai4comm]
+  MobiCom: [ai4comm]
+  MobiSys: [ai4comm]
+  MobiHoc: [ai4comm]
+  SenSys: [ai4comm]
+  CoNEXT: [ai4comm]
+  IMC: [ai4comm]
+  MSWiM: [ai4comm]
+  # Human-computer interaction
+  CHI: [hci]
+  UIST: [hci]
+  CSCW: [hci]
+  IUI: [hci]
+  DIS: [hci]
+  ASSETS: [hci]
+  ICWSM: [hci]

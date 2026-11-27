@@ -20,6 +20,9 @@
 - key: news
   title: News
   url: /news.html
+- key: resources
+  title: Resources
+  url: /resources.html
 - key: cv
   title: CV
   url: /assets/cv.pdf

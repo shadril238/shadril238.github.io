@@ -3,7 +3,7 @@
   headline: Promoted to Research Associate at ELITE Research Lab.
 
 - date: 2026-09-27
-  headline: Presented our paper on uncertainty in pathology foundation models as a poster at the MICCAI 2026 conference in Strasbourg, France.
+  headline: Our paper on uncertainty in pathology foundation models was presented as a poster at the MICCAI 2026 conference in Strasbourg, France.
   details: “Which Reliability Signal to Trust? Output vs. Representation Space Uncertainty Under Distribution Shift in Pathology Foundation Models”, at the MI4MedFM workshop on Mechanistic Interpretability for Medical Foundation Models, MICCAI 2026, Strasbourg Convention Center, France.
   link: https://papers.miccai.org/miccai-2026-sat/MI4MedFM_010.html
 
@@ -13,8 +13,8 @@
   link: https://bwchome2021.wixsite.com/bwcyu
 
 - date: 2026-08-15
-  headline: Concluded my time as a Software Engineer II at Brain Station 23.
-  details: Two and a half years building distributed fintech systems, from Associate Software Engineer to Software Engineer II.
+  headline: Ended my 2.5-year journey at Brain Station 23 as a Software Engineer II.
+  details: Built distributed backend systems for fintech, from event-driven microservices on Kafka to AI integrations in production services and high-throughput, fault-tolerant APIs, growing from Associate Software Engineer to Software Engineer II.
 
 - date: 2026-07-18
   headline: Shipped “Chat with Paper” for arXiv papers in ResearchScope.
@@ -40,8 +40,8 @@
   link: https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Ashadril238+is%3Amerged
 
 - date: 2026-01-05
-  headline: Became a Research Assistant at ELITE Research Lab.
-  details: Moved up from Research Intern after a year of work on LLM reasoning and agentic AI for low-resource languages.
+  headline: Promoted to Research Assistant at ELITE Research Lab.
+  details: After a year as a Research Intern working on LLM reasoning and agentic AI for low-resource languages.
 
 - date: 2026-01-02
   headline: Our systematic review of machine learning for mental health state detection was published in Frontiers in Digital Health.
