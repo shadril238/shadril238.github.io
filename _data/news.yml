@@ -1,4 +1,7 @@
 # News entries, newest first by `date` (YYYY-MM-DD). Rendered at build time.
+- date: 2026-11-30
+  headline: Served as a reviewer for the AgenticSE workshop at AAAI 2027 and reviewed 3 papers.
+
 - date: 2026-11-12
   headline: Promoted to Research Associate at ELITE Research Lab.
 
@@ -8,8 +11,8 @@
   link: https://papers.miccai.org/miccai-2026-sat/MI4MedFM_010.html
 
 - date: 2026-09-01
-  headline: Started a Master’s in Information and Communication Engineering at Yeungnam University as a KOICA Scholar.
-  details: Joined the Broadband Wireless Communication (BWC) Lab under Prof. Kwonhue Choi as a Research Assistant, working on AI for communication technology.
+  headline: Awarded the fully funded KOICA (by the Korean Government) Scholarship to pursue my Master’s in Information and Communication Engineering at Yeungnam University.
+  details: Joined the BWC Lab as a Research Assistant, working on AI for communication technology.
   link: https://bwchome2021.wixsite.com/bwcyu
 
 - date: 2026-08-15
