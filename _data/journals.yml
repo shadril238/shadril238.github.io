@@ -1,0 +1,454 @@
+# Top Q1 journals (/resources/journals/).
+#
+# Every venue here is SCIE-indexed and in the first quartile (Q1) of at least
+# one Journal Citation Reports category.
+#
+# Impact factors (`jif`) are the 2025 Journal Impact Factor from the JCR that
+# Clarivate released in June 2026. IEEE values come from IEEE's own title list
+# (open.ieee.org, August 2026). Leave `jif` empty when the current value has
+# not been confirmed: the page then shows "Check JCR" instead of a number.
+#
+# Fields:
+#   name       full journal title
+#   abbr       short name shown on the card
+#   issn       print ISSN, or the electronic ISSN when there is no print one
+#   publisher
+#   jif        2025 Journal Impact Factor (number), or empty
+#   fields     one or more keys from `fields` below
+#   ieee       IEEE Xplore publication number, adds an "IEEE Xplore" link
+#   note       optional one-line remark shown on the card
+
+edition: "JCR 2026 release (2025 Journal Impact Factor)"
+
+# key: used by journals below. label: shown on the filter chip and group
+# heading. The order here is the order the groups appear on the page.
+fields:
+  - { key: ai4comm, label: "AI4Comm" }
+  - { key: nlp, label: "NLP" }
+  - { key: vision, label: "Vision and Imaging" }
+  - { key: llm, label: "LLM and Generative AI" }
+  - { key: aiml, label: "AI and Machine Learning" }
+  - { key: hci, label: "HCI" }
+
+journals:
+  # ---------- AI for communications and networking ----------
+  - name: IEEE Communications Surveys & Tutorials
+    abbr: IEEE COMST
+    issn: 1553-877X
+    publisher: IEEE
+    jif: 50.6
+    fields: [ai4comm]
+    ieee: 9739
+  - name: IEEE Journal on Selected Areas in Communications
+    abbr: IEEE JSAC
+    issn: 0733-8716
+    publisher: IEEE
+    jif: 16.8
+    fields: [ai4comm]
+    ieee: 49
+  - name: IEEE Wireless Communications
+    abbr: IEEE WCM
+    issn: 1536-1284
+    publisher: IEEE
+    jif: 13.4
+    fields: [ai4comm]
+    ieee: 7742
+  - name: IEEE Transactions on Wireless Communications
+    abbr: IEEE TWC
+    issn: 1536-1276
+    publisher: IEEE
+    jif: 10.3
+    fields: [ai4comm]
+    ieee: 7693
+  - name: IEEE Network
+    abbr: IEEE Network
+    issn: 0890-8044
+    publisher: IEEE
+    jif: 8.8
+    fields: [ai4comm]
+    ieee: 65
+  - name: IEEE Transactions on Mobile Computing
+    abbr: IEEE TMC
+    issn: 1536-1233
+    publisher: IEEE
+    jif: 8.8
+    fields: [ai4comm]
+    ieee: 7755
+  - name: IEEE Internet of Things Journal
+    abbr: IEEE IoT-J
+    issn: 2327-4662
+    publisher: IEEE
+    jif: 8.7
+    fields: [ai4comm]
+    ieee: 6488907
+  - name: IEEE Vehicular Technology Magazine
+    abbr: IEEE VTM
+    issn: 1556-6072
+    publisher: IEEE
+    jif: 8.5
+    fields: [ai4comm]
+    ieee: 10209
+  - name: IEEE Transactions on Communications
+    abbr: IEEE TCOM
+    issn: 0090-6778
+    publisher: IEEE
+    jif: 8.4
+    fields: [ai4comm]
+    ieee: 26
+  - name: IEEE Communications Magazine
+    abbr: IEEE ComMag
+    issn: 0163-6804
+    publisher: IEEE
+    jif: 8.3
+    fields: [ai4comm]
+    ieee: 35
+  - name: IEEE Transactions on Cognitive Communications and Networking
+    abbr: IEEE TCCN
+    issn: 2332-7731
+    publisher: IEEE
+    jif: 8.0
+    fields: [ai4comm]
+    ieee: 6687307
+  - name: IEEE Transactions on Vehicular Technology
+    abbr: IEEE TVT
+    issn: 0018-9545
+    publisher: IEEE
+    jif: 7.5
+    fields: [ai4comm]
+    ieee: 25
+  - name: IEEE Transactions on Network Science and Engineering
+    abbr: IEEE TNSE
+    issn: 2327-4697
+    publisher: IEEE
+    jif: 7.3
+    fields: [ai4comm]
+    ieee: 6488902
+  - name: IEEE Transactions on Green Communications and Networking
+    abbr: IEEE TGCN
+    issn: 2473-2400
+    publisher: IEEE
+    jif: 6.9
+    fields: [ai4comm]
+    ieee: 7511293
+  - name: IEEE Transactions on Network and Service Management
+    abbr: IEEE TNSM
+    issn: 1932-4537
+    publisher: IEEE
+    jif: 5.7
+    fields: [ai4comm]
+    ieee: 4275028
+  - name: IEEE Transactions on Networking
+    abbr: IEEE ToN
+    issn: 2998-4157
+    publisher: IEEE
+    jif: 5.3
+    fields: [ai4comm]
+    ieee: 10723154
+    note: "Formerly IEEE/ACM Transactions on Networking; the JCR ranking is for the former title."
+
+  # ---------- Natural language processing ----------
+  - name: Computational Linguistics
+    abbr: CL
+    issn: 0891-2017
+    publisher: MIT Press
+    jif: 13.4
+    fields: [nlp, llm]
+    note: "Ranked first in the JCR Linguistics category."
+  - name: Transactions of the Association for Computational Linguistics
+    abbr: TACL
+    issn: 2307-387X
+    publisher: MIT Press
+    jif:
+    fields: [nlp, llm]
+    note: "Ranked 2nd of 312 journals in the JCR Linguistics category."
+  - name: IEEE Transactions on Audio, Speech and Language Processing
+    abbr: IEEE TASLP
+    issn: 2998-4173
+    publisher: IEEE
+    jif: 5.2
+    fields: [nlp]
+    ieee: 10723155
+    note: "Formerly IEEE/ACM TASLP; the JCR ranking is for the former title."
+  - name: IEEE Transactions on Affective Computing
+    abbr: IEEE TAFFC
+    issn: 1949-3045
+    publisher: IEEE
+    jif: 11.3
+    fields: [nlp, hci]
+    ieee: 5165369
+  - name: Information Processing & Management
+    abbr: IPM
+    issn: 0306-4573
+    publisher: Elsevier
+    jif: 8.1
+    fields: [nlp]
+
+  # ---------- Vision and imaging ----------
+  - name: IEEE Transactions on Pattern Analysis and Machine Intelligence
+    abbr: IEEE TPAMI
+    issn: 0162-8828
+    publisher: IEEE
+    jif: 20.4
+    fields: [vision, llm, aiml]
+    ieee: 34
+  - name: IEEE Transactions on Image Processing
+    abbr: IEEE TIP
+    issn: 1057-7149
+    publisher: IEEE
+    jif: 15.3
+    fields: [vision]
+    ieee: 83
+  - name: Medical Image Analysis
+    abbr: MedIA
+    issn: 1361-8415
+    publisher: Elsevier
+    jif: 14.0
+    fields: [vision]
+  - name: ACM Transactions on Graphics
+    abbr: ACM TOG
+    issn: 0730-0301
+    publisher: ACM
+    jif: 13.0
+    fields: [vision]
+  - name: ISPRS Journal of Photogrammetry and Remote Sensing
+    abbr: ISPRS J. P&RS
+    issn: 0924-2716
+    publisher: Elsevier
+    jif: 12.9
+    fields: [vision]
+  - name: IEEE Transactions on Medical Imaging
+    abbr: IEEE TMI
+    issn: 0278-0062
+    publisher: IEEE
+    jif: 12.4
+    fields: [vision]
+    ieee: 42
+  - name: IEEE Transactions on Circuits and Systems for Video Technology
+    abbr: IEEE TCSVT
+    issn: 1051-8215
+    publisher: IEEE
+    jif: 10.8
+    fields: [vision]
+    ieee: 76
+  - name: IEEE Signal Processing Magazine
+    abbr: IEEE SPM
+    issn: 1053-5888
+    publisher: IEEE
+    jif: 10.8
+    fields: [vision]
+    ieee: 79
+  - name: International Journal of Computer Vision
+    abbr: IJCV
+    issn: 0920-5691
+    publisher: Springer
+    jif: 10.3
+    fields: [vision]
+  - name: IEEE Transactions on Multimedia
+    abbr: IEEE TMM
+    issn: 1520-9210
+    publisher: IEEE
+    jif: 9.9
+    fields: [vision]
+    ieee: 6046
+  - name: IEEE Transactions on Geoscience and Remote Sensing
+    abbr: IEEE TGRS
+    issn: 0196-2892
+    publisher: IEEE
+    jif: 9.4
+    fields: [vision]
+    ieee: 36
+  - name: Pattern Recognition
+    abbr: PR
+    issn: 0031-3203
+    publisher: Elsevier
+    jif: 9.1
+    fields: [vision]
+  - name: IEEE Journal of Selected Topics in Signal Processing
+    abbr: IEEE JSTSP
+    issn: 1932-4553
+    publisher: IEEE
+    jif: 8.5
+    fields: [vision]
+    ieee: 4200690
+  - name: IEEE Transactions on Visualization and Computer Graphics
+    abbr: IEEE TVCG
+    issn: 1077-2626
+    publisher: IEEE
+    jif: 6.8
+    fields: [vision, hci]
+    ieee: 2945
+  - name: Computer Vision and Image Understanding
+    abbr: CVIU
+    issn: 1077-3142
+    publisher: Elsevier
+    jif: 4.3
+    fields: [vision]
+  - name: Image and Vision Computing
+    abbr: IVC
+    issn: 0262-8856
+    publisher: Elsevier
+    jif: 4.2
+    fields: [vision]
+
+  # ---------- LLMs, generative AI, and machine learning ----------
+  - name: Proceedings of the IEEE
+    abbr: Proc. IEEE
+    issn: 0018-9219
+    publisher: IEEE
+    jif: 30.9
+    fields: [aiml]
+    ieee: 5
+  - name: ACM Computing Surveys
+    abbr: ACM CSUR
+    issn: 0360-0300
+    publisher: ACM
+    jif: 30.4
+    fields: [llm, aiml]
+  - name: Nature Machine Intelligence
+    abbr: Nat. Mach. Intell.
+    issn: 2522-5839
+    publisher: Springer Nature
+    jif: 29.8
+    fields: [llm, aiml]
+  - name: Artificial Intelligence Review
+    abbr: AIRE
+    issn: 0269-2821
+    publisher: Springer
+    jif: 18.8
+    fields: [llm, aiml]
+  - name: Information Fusion
+    abbr: INFFUS
+    issn: 1566-2535
+    publisher: Elsevier
+    jif: 17.4
+    fields: [llm, aiml]
+  - name: IEEE Transactions on Evolutionary Computation
+    abbr: IEEE TEVC
+    issn: 1089-778X
+    publisher: IEEE
+    jif: 15.9
+    fields: [aiml]
+    ieee: 4235
+  - name: Artificial Intelligence
+    abbr: AIJ
+    issn: 0004-3702
+    publisher: Elsevier
+    jif: 14.0
+    fields: [aiml]
+  - name: IEEE Transactions on Knowledge and Data Engineering
+    abbr: IEEE TKDE
+    issn: 1041-4347
+    publisher: IEEE
+    jif: 11.6
+    fields: [llm, aiml]
+    ieee: 69
+  - name: IEEE Transactions on Cybernetics
+    abbr: IEEE T-CYB
+    issn: 2168-2267
+    publisher: IEEE
+    jif: 11.3
+    fields: [aiml]
+    ieee: 6221036
+  - name: IEEE Transactions on Fuzzy Systems
+    abbr: IEEE TFS
+    issn: 1063-6706
+    publisher: IEEE
+    jif: 10.2
+    fields: [aiml]
+    ieee: 91
+  - name: IEEE Transactions on Industrial Informatics
+    abbr: IEEE TII
+    issn: 1551-3203
+    publisher: IEEE
+    jif: 9.8
+    fields: [aiml]
+    ieee: 9424
+  - name: IEEE Transactions on Neural Networks and Learning Systems
+    abbr: IEEE TNNLS
+    issn: 2162-237X
+    publisher: IEEE
+    jif: 9.7
+    fields: [llm, aiml]
+    ieee: 5962385
+  - name: Expert Systems with Applications
+    abbr: ESWA
+    issn: 0957-4174
+    publisher: Elsevier
+    jif: 9.4
+    fields: [aiml]
+  - name: Engineering Applications of Artificial Intelligence
+    abbr: EAAI
+    issn: 0952-1976
+    publisher: Elsevier
+    jif: 9.0
+    fields: [aiml]
+  - name: IEEE Transactions on Big Data
+    abbr: IEEE TBD
+    issn: 2332-7790
+    publisher: IEEE
+    jif: 8.1
+    fields: [aiml]
+    ieee: 6687317
+  - name: Knowledge-Based Systems
+    abbr: KBS
+    issn: 0950-7051
+    publisher: Elsevier
+    jif: 8.0
+    fields: [llm, aiml]
+  - name: Applied Soft Computing
+    abbr: ASOC
+    issn: 1568-4946
+    publisher: Elsevier
+    jif: 7.8
+    fields: [aiml]
+  - name: IEEE Computational Intelligence Magazine
+    abbr: IEEE CIM
+    issn: 1556-603X
+    publisher: IEEE
+    jif: 7.7
+    fields: [aiml]
+    ieee: 10207
+  - name: Cognitive Computation
+    abbr: Cogn. Comput.
+    issn: 1866-9956
+    publisher: Springer
+    jif: 7.4
+    fields: [aiml]
+  - name: Neural Networks
+    abbr: NN
+    issn: 0893-6080
+    publisher: Elsevier
+    jif: 7.2
+    fields: [llm, aiml]
+  - name: Neurocomputing
+    abbr: NEUCOM
+    issn: 0925-2312
+    publisher: Elsevier
+    jif: 6.7
+    fields: [aiml]
+  - name: Information Sciences
+    abbr: INS
+    issn: 0020-0255
+    publisher: Elsevier
+    jif: 6.0
+    fields: [aiml]
+
+  # ---------- Human-computer interaction ----------
+  - name: International Journal of Human-Computer Studies
+    abbr: IJHCS
+    issn: 1071-5819
+    publisher: Elsevier
+    jif: 6.0
+    fields: [hci]
+  - name: Computers in Human Behavior
+    abbr: CHB
+    issn: 0747-5632
+    publisher: Elsevier
+    jif:
+    fields: [hci]
+  - name: ACM Transactions on Computer-Human Interaction
+    abbr: ACM TOCHI
+    issn: 1073-0516
+    publisher: ACM
+    jif:
+    fields: [hci]

@@ -2148,3 +2148,145 @@ a {
 .dl-view-tiles .dl-group:first-child {
     margin-top: 0;
 }
+
+/* ---------- Top Q1 journals (/resources/journals/) ---------- */
+
+.entry-mark .icon-book {
+    width: 1.75rem;
+    height: 1.75rem;
+}
+
+/* Cards set their own display, so make the hidden attribute win. */
+.jr-page [hidden] {
+    display: none !important;
+}
+
+html:not(.js) .jr-controls {
+    display: none;
+}
+
+/* Short labels and card text read better ragged than justified. */
+.jr-stats,
+.jr-list,
+.jr-status {
+    text-align: left;
+    -webkit-hyphens: manual;
+    hyphens: manual;
+}
+
+.jr-subtitle {
+    margin: -0.4rem 0 0.6rem;
+    color: var(--accent-strong);
+    font-family: "Crimson Pro", Georgia, serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.jr-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(118px, 1fr));
+    gap: 0.6rem;
+    margin: 0 0 0.4rem;
+    padding: 0;
+    list-style: none;
+}
+
+.jr-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background: var(--surface);
+}
+
+.jr-stat-total {
+    border-left: 3px solid var(--accent);
+}
+
+.jr-stat-num {
+    color: var(--accent-strong);
+    font: 700 1.35rem/1.1 ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+}
+
+.jr-stat-label {
+    color: var(--muted);
+    font-size: 0.8rem;
+    line-height: 1.3;
+}
+
+.jr-field {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--muted);
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.jr-field input,
+.jr-field select {
+    padding: 0.25rem 0.45rem;
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    background: var(--page);
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+
+.jr-field input {
+    width: 4.5rem;
+}
+
+.jr-field input:focus-visible,
+.jr-field select:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+}
+
+.jr-status {
+    margin: 1rem 0 0;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.jr-page .jr-group-title {
+    margin: 1.8rem 0 0.2rem;
+}
+
+.jr-page .jr-group:first-of-type .jr-group-title {
+    margin-top: 1rem;
+}
+
+.jr-page .jr-if .dl-count.dl-muted {
+    font-size: 1rem;
+}
+
+.jr-links {
+    order: 7;
+    margin: 0;
+    font-size: 0.84rem;
+}
+
+.jr-links a {
+    color: var(--accent-strong);
+}
+
+@media (max-width: 640px) {
+    .jr-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .jr-field {
+        flex: 1 1 auto;
+    }
+
+    .jr-field select {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+}

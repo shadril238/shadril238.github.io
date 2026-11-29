@@ -1,0 +1,106 @@
+---
+title: Top Q1 Journals
+description: "Where to submit: SCIE-indexed Q1 journals in AI4Comm, NLP, vision and imaging, LLMs and generative AI, AI and machine learning, and HCI, with their current impact factors."
+layout: wide
+nav: resources
+permalink: /resources/journals/
+---
+{%- assign cfg = site.data.journals %}
+{%- assign all_journals = cfg.journals %}
+        <section class="section dl-page dl-view-tiles jr-page" aria-labelledby="jr-title">
+            <p class="dl-crumb"><a href="{{ '/resources.html' | relative_url }}">Resources</a> /</p>
+            <h1 id="jr-title" class="section-title">Top Q1 Journals</h1>
+            <p class="jr-subtitle">Where to submit</p>
+            <p class="page-intro">SCIE-indexed, first-quartile journals in the areas I work in and read most. Each one is Q1 in at least one Journal Citation Reports category. A journal that spans several areas appears under each of them.</p>
+
+            <ul class="jr-stats" aria-label="Journal counts">
+                <li class="jr-stat jr-stat-total"><span class="jr-stat-num">{{ all_journals | size }}</span><span class="jr-stat-label">Q1 journals</span></li>
+                {%- for f in cfg.fields %}
+                {%- assign in_field = all_journals | where_exp: "j", "j.fields contains f.key" %}
+                <li class="jr-stat"><span class="jr-stat-num">{{ in_field | size }}</span><span class="jr-stat-label">{{ f.label }}</span></li>
+                {%- endfor %}
+            </ul>
+
+            <div class="dl-controls jr-controls">
+                <div class="filter-bar" role="group" aria-label="Filter by field">
+                    <span class="dl-filter-label">Field</span>
+                    <button class="filter-chip active" type="button" data-jr-field="all" aria-pressed="true">All</button>
+                    {%- for f in cfg.fields %}
+                    <button class="filter-chip" type="button" data-jr-field="{{ f.key }}" aria-pressed="false">{{ f.label }}</button>
+                    {%- endfor %}
+                </div>
+                <div class="filter-bar">
+                    <label class="dl-search">
+                        <span class="visually-hidden">Search journals</span>
+                        <input id="jr-search" type="search" placeholder="Search journals, publishers, ISSN…" autocomplete="off">
+                    </label>
+                    <label class="jr-field">
+                        <span>Min IF</span>
+                        <input id="jr-min" type="number" min="0" step="0.5" value="0" inputmode="decimal">
+                    </label>
+                    <label class="jr-field">
+                        <span>Sort</span>
+                        <select id="jr-sort">
+                            <option value="if-desc">Impact factor, high to low</option>
+                            <option value="if-asc">Impact factor, low to high</option>
+                            <option value="name">Name, A to Z</option>
+                        </select>
+                    </label>
+                </div>
+            </div>
+
+            <p id="jr-status" class="jr-status" role="status" aria-live="polite"></p>
+
+            {%- for f in cfg.fields %}
+            {%- assign in_field = all_journals | where_exp: "j", "j.fields contains f.key" | sort: "jif", "first" | reverse %}
+            <section class="jr-group" data-jr-group="{{ f.key }}" aria-labelledby="jr-g-{{ f.key }}">
+                <h2 class="dl-group jr-group-title" id="jr-g-{{ f.key }}">{{ f.label }} <span class="dl-group-count" data-jr-count>{{ in_field | size }}</span></h2>
+                <div class="dl-list jr-list">
+                    {%- for j in in_field %}
+                    <article class="dl-card jr-card" data-jif="{{ j.jif }}" data-name="{{ j.name | escape }}" data-search="{{ j.name | append: ' ' | append: j.abbr | append: ' ' | append: j.publisher | append: ' ' | append: j.issn | downcase | escape }}">
+                        <div class="dl-card-main">
+                            <div class="dl-head">
+                                <h3 class="dl-name">{{ j.abbr }}</h3>
+                                <span class="dl-rank dl-rank-top" title="SCIE, first quartile in Journal Citation Reports">Q1</span>
+                            </div>
+                            <p class="dl-full">{{ j.name }}</p>
+                            <p class="dl-meta">{{ j.publisher }} <span aria-hidden="true">·</span> ISSN {{ j.issn }}</p>
+                            {%- if j.note %}
+                            <p class="dl-note">{{ j.note }}</p>
+                            {%- endif %}
+                            <ul class="tag-row" aria-label="Fields">
+                                {%- for key in j.fields %}
+                                {%- assign fl = cfg.fields | where: "key", key | first %}
+                                <li class="blog-tag">{{ fl.label }}</li>
+                                {%- endfor %}
+                            </ul>
+                            <p class="jr-links">
+                                {%- if j.ieee %}
+                                <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber={{ j.ieee }}" target="_blank" rel="noreferrer">IEEE Xplore</a> <span aria-hidden="true">·</span>
+                                {%- endif %}
+                                <a href="https://portal.issn.org/resource/ISSN/{{ j.issn }}" target="_blank" rel="noreferrer">ISSN record</a>
+                            </p>
+                        </div>
+                        <div class="dl-clock jr-if">
+                            {%- if j.jif %}
+                            <span class="dl-count">{{ j.jif }}</span>
+                            <span class="dl-count-label">Impact factor</span>
+                            {%- else %}
+                            <span class="dl-count dl-muted">Check JCR</span>
+                            <span class="dl-count-label">Current value not confirmed</span>
+                            {%- endif %}
+                        </div>
+                    </article>
+                    {%- endfor %}
+                </div>
+            </section>
+            {%- endfor %}
+
+            <p class="dl-empty" id="jr-empty" hidden>No journal matches those filters.</p>
+
+            <p class="dl-source">
+                Impact factors are the 2025 Journal Impact Factor from Clarivate's Journal Citation Reports, released June 2026. IEEE values come from IEEE's own <a href="https://open.ieee.org/" target="_blank" rel="noreferrer">title list</a>. Every venue listed is SCIE-indexed and Q1 in at least one JCR category. "Check JCR" marks a journal whose current value I have not confirmed yet. ISSNs and publishers were checked against Crossref. Confirm current values in JCR before citing them formally.
+            </p>
+        </section>
+
+        <script src="{{ '/assets/js/journals.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
